@@ -113,14 +113,19 @@ export const Footer: React.FC = () => {
               </li>
 
               {siteConfig.contact.isPhoneConfigured && (
-                <li className="flex items-center gap-2.5">
-                  <Phone className="w-4 h-4 text-[#F5A21B] shrink-0" aria-hidden="true" />
-                  <a
-                    href={`tel:${siteConfig.contact.phone.replace(/\s+/g, '')}`}
-                    className="hover:text-[#F5A21B] transition-colors"
-                  >
-                    {siteConfig.contact.phone}
-                  </a>
+                <li className="flex items-start gap-2.5">
+                  <Phone className="w-4 h-4 text-[#F5A21B] shrink-0 mt-0.5" aria-hidden="true" />
+                  <div className="flex flex-col space-y-1">
+                    {siteConfig.contact.phones.map((num: string) => (
+                      <a
+                        key={num}
+                        href={`tel:${num.replace(/\s+/g, '')}`}
+                        className="hover:text-[#F5A21B] transition-colors tabular-nums"
+                      >
+                        {num}
+                      </a>
+                    ))}
+                  </div>
                 </li>
               )}
 

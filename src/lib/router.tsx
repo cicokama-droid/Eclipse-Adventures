@@ -33,7 +33,7 @@ function getRouteSeo(pathname: string): RouteSeo {
     return {
       title: 'Contact Us & Plan Your Trip | Eclipse Adventures',
       description:
-        'Request a free custom travel quote for Kenya safari tours, beach holidays, or outbound travel with Eclipse Adventures (+254 721 994 748 / info@eclipseadventures.co.ke).',
+        'Request a free custom travel quote for Kenya safari tours, beach holidays, or outbound travel with Eclipse Adventures (+25471 443 600 / +25475 733 172 / +254745 815 450).',
     };
   }
   return {

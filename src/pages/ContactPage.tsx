@@ -74,14 +74,19 @@ export const ContactPage: React.FC = () => {
                 {siteConfig.contact.isPhoneConfigured && (
                   <li className="flex items-start gap-3">
                     <Phone className="w-4 h-4 text-[#F5A21B] shrink-0 mt-1" aria-hidden="true" />
-                    <div>
+                    <div className="space-y-1">
                       <p className="font-medium text-white">Telephone</p>
-                      <a
-                        href={`tel:${siteConfig.contact.phone}`}
-                        className="text-xs text-[#F5A21B] hover:underline"
-                      >
-                        {siteConfig.contact.phone}
-                      </a>
+                      <div className="flex flex-col space-y-1">
+                        {siteConfig.contact.phones.map((num: string) => (
+                          <a
+                            key={num}
+                            href={`tel:${num.replace(/\s+/g, '')}`}
+                            className="text-xs text-[#F5A21B] hover:underline tabular-nums"
+                          >
+                            {num}
+                          </a>
+                        ))}
+                      </div>
                     </div>
                   </li>
                 )}

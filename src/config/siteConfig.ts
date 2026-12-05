@@ -16,8 +16,13 @@ const env =
     ? import.meta.env
     : ({} as Record<string, string | undefined>);
 
-const rawPhoneNumber = env.VITE_CONTACT_PHONE || '+254 721 994 748';
-const rawWhatsappNumber = (env.VITE_WHATSAPP_NUMBER || rawPhoneNumber).replace(/[^\d]/g, '');
+const defaultPhoneNumbers: string[] = ['+25471 443 600', '+25475 733 172', '+254745 815 450'];
+const rawPhoneEnv = typeof env.VITE_CONTACT_PHONE === 'string' ? env.VITE_CONTACT_PHONE : '';
+const phoneList: string[] = rawPhoneEnv
+  ? rawPhoneEnv.split(',').map((p: string) => p.trim()).filter(Boolean)
+  : defaultPhoneNumbers;
+const rawPhoneNumber = phoneList[0] || '';
+const rawWhatsappNumber = (env.VITE_WHATSAPP_NUMBER || '+254745 815 450').replace(/[^\d]/g, '');
 const rawContactEmail = env.VITE_CONTACT_EMAIL || 'info@eclipseadventures.co.ke';
 const rawOfficeAddress = env.VITE_OFFICE_ADDRESS || '';
 
@@ -31,11 +36,12 @@ export const siteConfig = {
   contact: {
     email: rawContactEmail,
     phone: rawPhoneNumber,
+    phones: phoneList,
     whatsappNumber: rawWhatsappNumber,
     officeAddress: rawOfficeAddress,
     officeHours: env.VITE_OFFICE_HOURS || 'Monday – Saturday (East Africa Time, EAT)',
     isEmailConfigured: Boolean(rawContactEmail),
-    isPhoneConfigured: Boolean(rawPhoneNumber),
+    isPhoneConfigured: phoneList.length > 0,
     isWhatsappConfigured: Boolean(rawWhatsappNumber),
     isAddressConfigured: Boolean(rawOfficeAddress),
   },
