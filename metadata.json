@@ -1,0 +1,6 @@
+{
+  "name": "Eclipse Adventures – African Safari & Travel",
+  "description": "Kenya-based tour and travel company offering bespoke wildlife safaris, beach holidays, mountain expeditions, and outbound journeys. Life Is a Safari, Let's Conquer It Together.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
