@@ -16,7 +16,7 @@ const env =
     ? import.meta.env
     : ({} as Record<string, string | undefined>);
 
-const defaultPhoneNumbers: string[] = ['+25471 443 600', '+25475 733 172', '+254745 815 450'];
+const defaultPhoneNumbers: string[] = ['+254714 433 600', '+254758 733 172', '+254745 815 450'];
 const rawPhoneEnv = typeof env.VITE_CONTACT_PHONE === 'string' ? env.VITE_CONTACT_PHONE : '';
 const phoneList: string[] = rawPhoneEnv
   ? rawPhoneEnv.split(',').map((p: string) => p.trim()).filter(Boolean)
