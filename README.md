@@ -10,7 +10,7 @@ Official three-page web application for **Eclipse Adventures**, a Kenya-based to
 
 1. **Home (`/`)**: Full-screen savannah hero, company introduction, Travel Experiences, Popular Kenyan Destinations (with detail modals), Why Choose Us, Featured Sample Safari Packages (with category filtering & inline itinerary modals), Photo Gallery (with lightbox viewer), Verified Traveller Reviews section, and CTA.
 2. **About Us (`/about`)**: Company story, Mission, Vision, Core Values, approach to travel, and inbound/outbound tourism services.
-3. **Contact Us (`/contact`)**: Validated travel enquiry form (`POST /api/enquiry`), direct telephone/WhatsApp (`+254714 433 600`, `+254758 733 172`, `+254745 815 450`), email (`info@eclipseadventures.co.ke`), and configurable social directory links.
+3. **Contact Us (`/contact`)**: Validated travel enquiry form (`POST /api/enquiry`), direct telephone/WhatsApp (`+254714 433 600`, `+254758 733 172`, `+254745 815 450`), email (`bqadventureslimited@gmail.com`), and configurable social directory links.
 
 ---
 
@@ -35,4 +35,4 @@ npm run lint      # Runs TypeScript type-checking
 npm run build     # Builds production bundle into dist/
 ```
 
-For email delivery on Vercel or Node.js, set `RESEND_API_KEY` and `ENQUIRY_TO_EMAIL=info@eclipseadventures.co.ke` as server-side environment variables.
+For email delivery on Vercel or Node.js, set `RESEND_API_KEY` and `ENQUIRY_TO_EMAIL=bqadventureslimited@gmail.com` as server-side environment variables.

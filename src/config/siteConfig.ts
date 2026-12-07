@@ -23,7 +23,7 @@ const phoneList: string[] = rawPhoneEnv
   : defaultPhoneNumbers;
 const rawPhoneNumber = phoneList[0] || '';
 const rawWhatsappNumber = (env.VITE_WHATSAPP_NUMBER || '+254745 815 450').replace(/[^\d]/g, '');
-const rawContactEmail = env.VITE_CONTACT_EMAIL || 'info@eclipseadventures.co.ke';
+const rawContactEmail = env.VITE_CONTACT_EMAIL || 'bqadventureslimited@gmail.com';
 const rawOfficeAddress = env.VITE_OFFICE_ADDRESS || '';
 
 export const siteConfig = {
